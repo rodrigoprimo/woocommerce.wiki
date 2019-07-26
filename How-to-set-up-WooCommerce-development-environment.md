@@ -73,7 +73,7 @@ Whilst developing we recommend adding support to your editor for the following (
 
 1. Running unit tests
 2. Running e2e tests
-3. [Extra VVV configurations](ExtraVVVConfigurations)
+3. [Extra VVV configurations](Extra-VVV-Configurations)
 
 
 
