@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Activate Xdebug in VVV](#activate-xdebug-in-vvv)
+- [Email setup in VVV](#email-setup-in-vvv)
+  - [Setting up Gmail SMTP server](#setting-up-gmail-smtp-server)
+- [Setting up a project in PHPStorm](#setting-up-a-project-in-phpstorm)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### Activate Xdebug in VVV
 
 Running `xdebug_on` inside Vagrant seems to be broken for me (Peter) as of 2019-05-14, so here are manual steps:
