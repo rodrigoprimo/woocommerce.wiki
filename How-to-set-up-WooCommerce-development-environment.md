@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Pre-requisites](#pre-requisites)
+- [Configure a local WordPress instance](#configure-a-local-wordpress-instance)
+- [Clone WooCommerce repository and install dependencies](#clone-woocommerce-repository-and-install-dependencies)
+- [IDE integrations](#ide-integrations)
+- [Additional resources](#additional-resources)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 This page will guide you through the process of setting up WooCommerce development environment on your local machine. It should work on Linux, MacOS, or Windows 10 with the Linux Subsystem.
 
 ## Pre-requisites
@@ -91,3 +103,4 @@ Unit tests are ran using [phpunit](https://packagist.org/packages/phpunit/phpuni
     > Time: 2.5 minutes, Memory: 84.25MB
     >
     > OK (1404 tests, 5226 assertions)
+
