@@ -1,4 +1,4 @@
-This page will guide you through the process of setting up WooCommerce development environment on your local machine. It should work on Linux, MacOS, or Windows 10 with the Linux Subsystem.
+This page will guide you through the process of setting up WooCommerce development environment on your local machine. It should work on Linux, macOS, or Windows 10 with the Linux Subsystem.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -16,13 +16,13 @@ This page will guide you through the process of setting up WooCommerce developme
 
 Before starting, make sure you have the following software installed and working on your machine:
 
-1. [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to clone the WooCommerce repository (or your personal fork of the WooCommerce repository).
+1. [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to clone the WooCommerce repository (or your fork of the WooCommerce repository).
 2. [NPM](https://www.npmjs.com/get-npm) to install Node packages used to build assets and other tasks.
 3. [Composer](https://getcomposer.org/download/) to install PHP packages required by WooCommerce such as the `woocommerce-rest-api` and the `jetpack-autoloader`. It's also necessary to use the PHP CodeSniffer that ensures your code follows code standards.
 
 ## Configure a local WordPress instance
 
-For this guide we will use [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV), which is a local WordPress developer environment built using Vagrant and VirtualBox, to run a local WordPress instance and install WooCommerce on top of it. But it is worth noting that it is possible to set up a WooCommerce development environment using several other stacks (docker, LAMP, etc). If you opt to use a solution other than VVV, you can skip to the next section. Keep in mind that you might need to make some small adjustments to the steps in the rest of this guide.
+For this guide we will use [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV), which is a local WordPress development environment built using Vagrant and VirtualBox, to run a local WordPress instance and install WooCommerce on top of it. But it is worth noting that it is possible to set up a WooCommerce development environment using several other stacks (docker, LAMP, etc). If you opt to use a solution other than VVV, you can skip to the next section. Keep in mind that you might need to make some small adjustments to the steps in the rest of this guide.
 
 To configure our local WordPress instance, you will need to:
 
@@ -33,41 +33,41 @@ To configure our local WordPress instance, you will need to:
 
 ## Clone WooCommerce repository and install dependencies
 
-To install WooCommerce on your WordPress installation, you need to decide whether you will clone the WooCommerce repository directly or your own WooCommerce fork. If you plan to contribute to WooCommerce code base, it is recommended that you clone your own fork. If needed, see [this GitHub document on how to create a fork](https://help.github.com/en/articles/fork-a-repo).
+To install WooCommerce on your WordPress installation, you need to decide whether you will clone the WooCommerce repository directly or your WooCommerce fork. If you plan to contribute to WooCommerce code base, it is recommended that you clone your fork. If needed, see [this GitHub document on how to create a fork](https://help.github.com/en/articles/fork-a-repo).
 
 In your terminal:
 
 1. Go to the WordPress plugins directory:
-	```
-	$ cd ~/vagrant-local/www/wordpress-one/public_html/wp-content/plugins/
-	```
+    ```
+    $ cd ~/vagrant-local/www/wordpress-one/public_html/wp-content/plugins/
+    ```
 2. Clone the repository:
-	* If cloning WooCommerce repository:
-	```
-	$ git clone git@github.com:woocommerce/woocommerce.git
-	```
-	* If cloning your own fork replace `USER_NAME` with your GitHub username:
-	```
-	$ git clone git@github.com:USER_NAME/woocommerce.git
-	```
+    * If cloning WooCommerce repository:
+    ```
+    $ git clone git@github.com:woocommerce/woocommerce.git
+    ```
+    * If cloning your own fork replace `USER_NAME` with your GitHub username:
+    ```
+    $ git clone git@github.com:USER_NAME/woocommerce.git
+    ```
 3. Install dependencies:
-	```
-	$ cd woocommerce
-	$ npm install
-	$ composer install
-	```
+    ```
+    $ cd woocommerce
+    $ npm install
+    $ composer install
+    ```
 
 ## IDE integrations
 
-WooCommerce core has linting rules in place via pre-commit hooks to ensure code standards are used. Ensure you have installed NPM and Composer packages so these are set up!
+WooCommerce core has linting rules in place via pre-commit hooks to ensure code standards are used. Ensure you have installed NPM and Composer packages, so these are set up!
 
-Whilst developing we recommend adding support to your editor for the following (most IDEs have plugins for this):
+While developing, we recommend adding support to your editor for the following (most IDEs have plugins for this):
 
 - phpcs
-	* [VS Studio Code extension](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs)
+    * [VS Studio Code extension](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs)
 - eslint
 - editorconfig
-	* [VS Studio Code extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
+    * [VS Studio Code extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
  
 ## Additional resources
 
