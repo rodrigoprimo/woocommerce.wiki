@@ -1,6 +1,4 @@
-## Running unit tests in VVV
-
-Unit tests are ran using [phpunit](https://packagist.org/packages/phpunit/phpunit). We install this as one of our Composer dependencies, so if you've followed the steps above, the following should work for you. 
+This page shows how to run WooCommerce unit tests for an environment using VVV. Unit tests are ran using [phpunit](https://packagist.org/packages/phpunit/phpunit).
 
 1. Log into the Vagrant virtual machine from vagrant-local directory
     ```sh
@@ -9,7 +7,7 @@ Unit tests are ran using [phpunit](https://packagist.org/packages/phpunit/phpuni
     
 2. In the Vagrant VM, go to the WooCommerce directory. If you've not yet installed composer, do so now.
     ```sh
-    $ cd /srv/www/wordpress-local/public_html/wp-content/plugins/woocommerce
+    $ cd /srv/www/wordpress-one/public_html/wp-content/plugins/woocommerce
     $ composer install
     ```
     
